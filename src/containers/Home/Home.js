@@ -39,7 +39,7 @@ export default class Home extends Component {
               <li className="home__socials-item">
                 <a
                   className="home-socials__link home-socials__link-01"
-                  href="https://github.com/Loratadin"
+                  href="https://github.com/tkryvets"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -49,7 +49,7 @@ export default class Home extends Component {
               <li className="home__socials-item">
                 <a
                   className="home-socials__link home-socials__link-02"
-                  href="https://www.linkedin.com/in/tatsiana-shulha-450413b8/"
+                  href="https://www.linkedin.com/in/tatiana-kryvets-450413b8/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

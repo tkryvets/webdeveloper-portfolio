@@ -5,9 +5,8 @@ export default class YouTubeChannel extends Component {
     render() {
         return (
             <div className="youtube__wrap">
-                <div className="question">Why do you publish videos on YouTube?</div>
-                <div className="answer">There are topics that draw my attention because I faced challenges and after a long struggle found out "how it works". For some questions I couldn't find an answer on YouTube, so there was a space to create one by myself.
-                </div>
+                <div className="question">How do you share your passion for programming?</div>
+                <div className="answer">I enjoy breaking down complex programming concepts into simple, practical examples. Recently, I have also been exploring how young children learn computational thinking through play and creativity.</div>
                 <div className="youtube__container">
                     <a href="https://youtu.be/5JmGg8vidZM" target="blank" rel="noopener" className="youtube__thumbnail-wrap">
                         <img className="youtube__thumbnail" alt="" src={require('../../assets/you-thumb-1.jpg')}/>

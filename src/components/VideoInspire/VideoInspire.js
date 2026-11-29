@@ -7,7 +7,6 @@ class VideoInspire extends Component {
 	render() {
 		return (
 			<div>
-				<div className="question">I wrote the questions you might want to ask me. Let's start!</div>
 				<div className="question">Tell me something to inspire me today</div>
 				<div>
 					<div className="answer">

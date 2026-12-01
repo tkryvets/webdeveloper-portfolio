@@ -67,7 +67,7 @@ export default class VideoTalk extends Component {
                     <div className="video-container-wrapper">
                         <div className="video-container">
                                 <video onClick={this.toggleVideoPlay} id="player" className="video">
-                                    <source type="video/mp4" src="https://s3.amazonaws.com/webdeveloper-portfolio-assets/about-me.mp4"/>
+                                    <source type="video/mp4" src="https://s3.amazonaws.com/webdeveloper-portfolio-assets/about-me.mp4?v=2"/>
                                 </video>
                             <div className="video-talk__controls">
                                 <div onClick={this.toggleVideoPlay} className={`${!isVideoPlaying || isVideoFinished ? "video-talk__control-wrap" : "video-talk__control-hidden"}`}>
@@ -88,7 +88,7 @@ export default class VideoTalk extends Component {
                             controls
                             width="100%"
                             height="auto"
-                            url={"https://s3.amazonaws.com/webdeveloper-portfolio-assets/about-me.mp4"} />
+                            url={"https://s3.amazonaws.com/webdeveloper-portfolio-assets/about-me.mp4?v=2"} />
                     </VideoContainer>
                 )}
                 {/* <div className={`${isGifHidden ? "video-talk__video-grid-container" : "video-talk__gif-grid-container"}`}>

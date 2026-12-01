@@ -1,0 +1,31 @@
+.contact__section {
+  margin: 20px 0 40px;
+}
+.contact__text,
+.contact__button {
+  font-size: 20px;
+}
+.contact__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+.contact__button {
+  padding: 10px 16px;
+  border: 2px solid #061826;
+  border-radius: 8px;
+  color: #061826;
+  text-decoration: none;
+}
+.contact__button--primary {
+  background: #061826;
+  color: #fff;
+}
+
+@media (min-width: 769px) {
+  .contact__text,
+  .contact__button {
+    font-size: 23px;
+  }
+}
